@@ -1,17 +1,17 @@
 # Vendor Evaluation Template
 
 ## Vendor Details
-- Name:
-- Service:
-- Primary Contact:
+- Name: Arpit
+- Service: Photographer
+- Primary Contact: N/A
 
 ## Evaluation Criteria
-- Pricing:
-- Contract Terms:
-- Security/Compliance:
-- Support Model:
+- Pricing: $100 / photos
+- Contract Terms: Hire forever
+- Security/Compliance: N/A
+- Support Model: N/A
 
 ## Decision
-- Status:
+- Status: Approved
 - Notes:
 - Next Steps:
